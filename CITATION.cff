@@ -33,5 +33,13 @@
     "Analects",
     "marginalia",
     "TEI"
+  ],
+  "doi": "10.5281/zenodo.24537596",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24537595",
+      "description": "Zenodo series DOI for all versions"
+    }
   ]
 }
