@@ -1,0 +1,37 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "梧陰雜記餘（RB00002345） / Goin zakkiyo: Transcription Dataset",
+  "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "date-released": "2026-11-26",
+  "url": "https://github.com/poplolioi11/goin-zakkiyo/releases/tag/v0.1.0",
+  "repository-code": "https://github.com/poplolioi11/goin-zakkiyo",
+  "abstract": "Goin zakkiyo is a manuscript of miscellaneous notes attributed to Kiyokawa Goin, held in the Fujikawa Collection at Kyoto University (RB00002345). It includes entries headed 七祖 and 支干, an account that mentions the Shōhei edition of the Analects, and passages concerning pregnancy and medical prescriptions. Its mixed Literary Chinese and Japanese writing, marginal notes, and diagonal marks offer evidence of how an Edo-period physician organized scholarly observations, quotations, and medical material. The dataset maps to 37 official images, including 33 images bearing the main text, and provides JSON, TXT, TEI, and an item-level review ledger. The AI-reviewed edition records 248 unresolved comparison items in the primary review. Full human collation is outstanding.",
+  "keywords": [
+    "江戶學術史",
+    "日本醫學史",
+    "和漢混寫",
+    "古籍寫本",
+    "隨筆",
+    "論語",
+    "欄外細註",
+    "富士川文庫",
+    "Edo-period scholarship",
+    "Japanese medical history",
+    "Literary Chinese and Japanese",
+    "manuscript transcription",
+    "miscellany",
+    "Analects",
+    "marginalia",
+    "TEI"
+  ]
+}
