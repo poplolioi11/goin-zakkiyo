@@ -1,4 +1,4 @@
-# 梧陰雜記餘（RB00002345） / Goin zakkiyo: Transcription Dataset
+# 梧陰雜記餘(京都大學 RB00002345,寫本)轉錄 / Goin zakkiyo: Transcription
 
 京都大學附屬圖書館富士川文庫藏一冊和裝中本抄本，館目原題為「梧陰雑記余」。底本索書號 コ/5，登錄號 184640。 [館目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002345) · [館藏 IIIF](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002345/manifest.json)
 
@@ -38,3 +38,13 @@ The two independent readings used the same fixed source images. Claude produced 
 曲宸宇（Chu, Chen-Yu）。2026。梧陰雜記餘（RB00002345） / Goin zakkiyo: Transcription Dataset。v0.1.0。資料集。 [固定發行](https://github.com/poplolioi11/goin-zakkiyo/releases/tag/v0.1.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24537596) · [系列 DOI](https://doi.org/10.5281/zenodo.24537595)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.1.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 37 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/goin-zakkiyo/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->

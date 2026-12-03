@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "梧陰雜記餘（RB00002345） / Goin zakkiyo: Transcription Dataset",
+  "title": "梧陰雜記餘(京都大學 RB00002345,寫本)轉錄 / Goin zakkiyo: Transcription",
   "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
   "version": "0.1.0",
   "authors": [
@@ -17,8 +17,13 @@
   "repository-code": "https://github.com/poplolioi11/goin-zakkiyo",
   "abstract": "Goin zakkiyo is a manuscript of miscellaneous notes attributed to Kiyokawa Goin, held in the Fujikawa Collection at Kyoto University (RB00002345). It includes entries headed 七祖 and 支干, an account that mentions the Shōhei edition of the Analects, and passages concerning pregnancy and medical prescriptions. Its mixed Literary Chinese and Japanese writing, marginal notes, and diagonal marks offer evidence of how an Edo-period physician organized scholarly observations, quotations, and medical material. The dataset maps to 37 official images, including 33 images bearing the main text, and provides JSON, TXT, TEI, and an item-level review ledger. The AI-reviewed edition records 248 unresolved comparison items in the primary review. Full human collation is outstanding.",
   "keywords": [
-    "江戶學術史",
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
+    "History of Japanese Medicine",
+    "醫家筆記",
+    "Physicians' Notebooks",
+    "江戶學術史",
     "和漢混寫",
     "古籍寫本",
     "隨筆",
@@ -32,7 +37,21 @@
     "miscellany",
     "Analects",
     "marginalia",
-    "TEI"
+    "TEI",
+    "Medical manuscripts",
+    "醫學寫本",
+    "History of obstetrics",
+    "產科史",
+    "Medical prescriptions",
+    "醫方",
+    "Miscellanies",
+    "雜記",
+    "妊娠",
+    "Pregnancy",
+    "日本醫學",
+    "Japanese medicine",
+    "產科",
+    "Obstetrics"
   ],
   "doi": "10.5281/zenodo.24537596",
   "identifiers": [
